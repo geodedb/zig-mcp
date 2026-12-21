@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.28] - 2026-12-21
+
+### Changed
+
+- Align OTel v0.1.31 and FIPS v0.1.4 with the Geode dependency tree (SONNY-738).
+
 ## [0.1.27] - 2026-11-17
 
 ### Changed
